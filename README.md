@@ -118,8 +118,4 @@ The file can be a plain list of `{"tool", "args", "result"}`, a Messages API tra
 - [ ] hooks for LangGraph and the OpenAI Agents SDK
 - [ ] optional embedding similarity for paraphrased calls
 
-## 한국어
-
-에이전트가 같은 도구를 같은 인자로 반복하거나, 몇 단계를 돌고 돌거나, 새 결과 없이 헛도는 순간을 실행 중에 잡아냅니다. 단계 수 제한보다 훨씬 이른 시점에 멈출 수 있고, 공개된 SWE-agent 실행 600개로 확인했을 때 성공한 실행을 잘못 멈추는 비율은 GPT-4 11%, Claude 3 Opus 0%입니다. 저장된 대화 기록(Anthropic, OpenAI 형식)도 그대로 분석합니다.
-
 MIT.

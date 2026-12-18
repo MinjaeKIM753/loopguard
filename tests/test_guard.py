@@ -71,11 +71,11 @@ def test_wrap_blocks_before_running():
         ran.append(q)
         return f"results for {q}"
 
-    search("x"); search("y"); search("x")   # x twice: warn only
+    search("y"); search("x"); search("x")   # x twice, same answer: warn only
     with pytest.raises(LoopDetected) as e:
         search("x")
     assert e.value.verdict.rule == "repeat"
-    assert ran == ["x", "y", "x"]
+    assert ran == ["y", "x", "x"]
 
 
 def test_raise_on_stop():
@@ -128,3 +128,28 @@ def test_no_false_alarm_on_normal_run():
     ]
     g = Guard()
     assert all(g.step(t, a, r).level == "ok" for t, a, r in trace)
+
+
+def test_same_call_with_new_output_is_not_a_repeat():
+    # Re-running a test after each edit, or scrolling a file
+    g = Guard()
+    for i in range(6):
+        assert g.step("scroll_down", None, f"lines {i*100}-{i*100+99}").level != "stop"
+    for i in range(4):
+        g.step("edit", {"line": i}, f"file now v{i}")
+        assert g.step("python", "repro.py", "still broken").level != "stop"
+
+
+def test_same_call_same_output_stops():
+    g = Guard()
+    g.step("edit", "10:10 bad", "syntax error")
+    g.step("edit", "10:10 bad", "syntax error")
+    assert g.step("edit", "10:10 bad", "syntax error").rule == "repeat"
+
+
+def test_change_in_between_resets_repeat():
+    g = Guard()
+    g.step("python", "t.py", "fail")
+    g.step("python", "t.py", "fail")
+    g.step("edit", "fix", "file changed")
+    assert g.step("python", "t.py", "fail").level != "stop"

@@ -27,6 +27,7 @@ class Call:
     key: str = ""
     words: frozenset[str] = frozenset()
     result_key: str | None = None
+    novel: bool = False
 
 
 @dataclass
@@ -51,7 +52,7 @@ class Rules:
     """A run of 2..cycle_max_period calls repeated cycle_reps times -> stop."""
     stall: int = 6
     """This many calls in a row that return nothing new -> stop."""
-    errors: int = 3
+    errors: int = 4
     """The same tool failing this many times in a row -> stop."""
     max_steps: int | None = None
     window: int = 30
@@ -172,14 +173,25 @@ class Guard:
         return Verdict("ok")
 
     def _check_repeat(self, call: Call) -> Verdict:
+        # Same call is only a repeat if it also got the same answer. Re-running a
+        # test after an edit, or scrolling a file, gives new output each time and
+        # is progress. Without a result yet (wrap() checks before running), judge
+        # by the answer the earlier matching calls got.
         r = self.rules
-        same = 0
-        for past in self.history:
-            if past.tool != call.tool:
-                continue
-            if past.key == call.key or (r.similar < 1.0 and _jaccard(past.words, call.words) >= r.similar):
-                same += 1
-        return self._limit("repeat", same, r.repeat, f"{call.tool} called {same}x with the same arguments")
+        # Anything that produced a never-seen result in between (an edit, a new
+        # search) means the world changed, so older matches stop counting.
+        hist = list(self.history)[:-1]
+        start = max((i + 1 for i, p in enumerate(hist) if p.novel and p.key != call.key), default=0)
+        matches = [
+            past for past in hist[start:]
+            if past.tool == call.tool and (
+                past.key == call.key
+                or (r.similar < 1.0 and _jaccard(past.words, call.words) >= r.similar)
+            )
+        ]
+        ref = call.result_key if call.result_key is not None else (matches[-1].result_key if matches else None)
+        same = 1 + sum(1 for m in matches if m.result_key is None or ref is None or m.result_key == ref)
+        return self._limit("repeat", same, r.repeat, f"{call.tool} called {same}x with the same arguments and result")
 
     def _check_cycle(self) -> Verdict:
         r = self.rules
@@ -204,6 +216,7 @@ class Guard:
             self._stall += 1
         else:
             self._seen_results.add(call.result_key)
+            call.novel = True
             self._stall = 0
         return self._limit("stall", self._stall, self.rules.stall, f"{self._stall} calls in a row with nothing new")
 

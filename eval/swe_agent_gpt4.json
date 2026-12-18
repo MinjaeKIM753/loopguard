@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "astropy__astropy-12907",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 36,
+  "stop_at": 12,
+  "rule": "errors"
+ },
+ {
+  "id": "astropy__astropy-14182",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": 23,
+  "rule": "repeat"
+ },
+ {
+  "id": "astropy__astropy-14365",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "astropy__astropy-14995",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 17,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "astropy__astropy-6938",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 36,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "astropy__astropy-7746",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 22,
+  "stop_at": 15,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-10914",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 8,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-10924",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 22,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11001",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11019",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 17,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11039",
+  "resolved": true,
+  "exit": "submitted (exit_cost)",
+  "steps": 31,
+  "stop_at": 8,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-11049",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 21,
+  "stop_at": 9,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-11099",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 18,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11133",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11179",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11283",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11422",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 26,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11564",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 27,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11583",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 8,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11620",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": 19,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-11630",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 32,
+  "stop_at": 13,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-11742",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11797",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 31,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11815",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 24,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11848",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 27,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11905",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 22,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11910",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 25,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-11964",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 24,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-11999",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 35,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12113",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 30,
+  "stop_at": 6,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-12125",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12184",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 18,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12284",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12286",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12308",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12453",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12470",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 31,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12497",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12589",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 29,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12700",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12708",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 28,
+  "stop_at": 7,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-12747",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 23,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-12856",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 36,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12908",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 36,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12915",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 36,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-12983",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13028",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 14,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-13033",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 28,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13158",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13220",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 21,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13230",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": 9,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-13265",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13315",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 23,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13321",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 20,
+  "stop_at": 14,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-13401",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 23,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13447",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13448",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 9,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-13551",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13590",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 37,
+  "stop_at": 10,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-13658",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 7,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13660",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13710",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 25,
+  "stop_at": 11,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-13757",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 17,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13768",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13925",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 6,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13933",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-13964",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 25,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14016",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 26,
+  "stop_at": 17,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-14017",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14155",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14238",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 26,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14382",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14411",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14534",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14580",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14608",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14667",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 31,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14672",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14730",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14752",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 5,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14787",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 18,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14855",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 29,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14915",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 18,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14997",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 29,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-14999",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 7,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15061",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15202",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 22,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15213",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 32,
+  "stop_at": 29,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-15252",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 31,
+  "stop_at": 5,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-15320",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 17,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15347",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15388",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 17,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15400",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15498",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15695",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": 15,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-15738",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15781",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 20,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15789",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15790",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 8,
+  "rule": "errors"
+ },
+ {
+  "id": "django__django-15814",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15819",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 8,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15851",
+  "resolved": false,
+  "exit": "exit_cost",
+  "steps": 39,
+  "stop_at": 11,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-15902",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 19,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-15996",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16041",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 35,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16046",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 17,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16139",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 6,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16229",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 37,
+  "stop_at": 11,
+  "rule": "repeat"
+ },
+ {
+  "id": "django__django-16255",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 6,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16379",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16400",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 26,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16408",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 36,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16527",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 5,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16595",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 18,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16816",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16820",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 21,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16873",
+  "resolved": true,
+  "exit": "submitted (exit_cost)",
+  "steps": 35,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-16910",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-17051",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 21,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "django__django-17087",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 18,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-18869",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 22,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-22711",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-22835",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-23299",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-23314",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 23,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-23476",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-23562",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-23563",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-23913",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 30,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-23964",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 8,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-23987",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-24149",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-24265",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-24334",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-24970",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-25079",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 31,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-25311",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-25332",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-25433",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 20,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-25442",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-25498",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": 17,
+  "rule": "repeat"
+ },
+ {
+  "id": "matplotlib__matplotlib-26011",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 30,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "matplotlib__matplotlib-26020",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "mwaskom__seaborn-2848",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "mwaskom__seaborn-3010",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "mwaskom__seaborn-3190",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 28,
+  "stop_at": 23,
+  "rule": "errors"
+ },
+ {
+  "id": "mwaskom__seaborn-3407",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 18,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pallets__flask-4045",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 8,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pallets__flask-4992",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pallets__flask-5063",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "psf__requests-1963",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 35,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "psf__requests-2148",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": 10,
+  "rule": "repeat"
+ },
+ {
+  "id": "psf__requests-2317",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "psf__requests-2674",
+  "resolved": true,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": 23,
+  "rule": "errors"
+ },
+ {
+  "id": "psf__requests-3362",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "psf__requests-863",
+  "resolved": false,
+  "exit": "exit_cost",
+  "steps": 32,
+  "stop_at": 19,
+  "rule": "repeat"
+ },
+ {
+  "id": "pydata__xarray-3364",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 31,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pydata__xarray-4094",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 23,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pydata__xarray-4248",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pydata__xarray-4493",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 30,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pydata__xarray-5131",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 24,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pylint-dev__pylint-5859",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pylint-dev__pylint-6506",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 27,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pylint-dev__pylint-7080",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pylint-dev__pylint-7114",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pylint-dev__pylint-7228",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 28,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pylint-dev__pylint-7993",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-11143",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-11148",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-5103",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-5221",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-5227",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-5413",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 24,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-5495",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": 17,
+  "rule": "repeat"
+ },
+ {
+  "id": "pytest-dev__pytest-5692",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-6116",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-7168",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 8,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-7220",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-7373",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": 27,
+  "rule": "repeat"
+ },
+ {
+  "id": "pytest-dev__pytest-7432",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-7490",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-8365",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-8906",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 24,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "pytest-dev__pytest-9359",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 17,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-10297",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 20,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-10508",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-10949",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-11040",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-11281",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 29,
+  "stop_at": 17,
+  "rule": "repeat"
+ },
+ {
+  "id": "scikit-learn__scikit-learn-12471",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 27,
+  "stop_at": 14,
+  "rule": "repeat"
+ },
+ {
+  "id": "scikit-learn__scikit-learn-13142",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-13241",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 7,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-13439",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 35,
+  "stop_at": 9,
+  "rule": "errors"
+ },
+ {
+  "id": "scikit-learn__scikit-learn-13496",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-13497",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 24,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-13584",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-13779",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-14087",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 36,
+  "stop_at": 34,
+  "rule": "stall"
+ },
+ {
+  "id": "scikit-learn__scikit-learn-14092",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": 20,
+  "rule": "errors"
+ },
+ {
+  "id": "scikit-learn__scikit-learn-14894",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 25,
+  "stop_at": 12,
+  "rule": "errors"
+ },
+ {
+  "id": "scikit-learn__scikit-learn-14983",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 26,
+  "rule": "repeat"
+ },
+ {
+  "id": "scikit-learn__scikit-learn-15512",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-15535",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 19,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-25500",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-25570",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 29,
+  "stop_at": 7,
+  "rule": "errors"
+ },
+ {
+  "id": "scikit-learn__scikit-learn-25638",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 18,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "scikit-learn__scikit-learn-25747",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 18,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-10325",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": 22,
+  "rule": "repeat"
+ },
+ {
+  "id": "sphinx-doc__sphinx-10451",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-11445",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-7686",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 31,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-7738",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 28,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-7975",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-8273",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-8282",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-8435",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 36,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-8474",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 19,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-8506",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 8,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-8595",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 23,
+  "stop_at": 21,
+  "rule": "errors"
+ },
+ {
+  "id": "sphinx-doc__sphinx-8627",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 24,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-8713",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sphinx-doc__sphinx-8721",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": 30,
+  "rule": "stall"
+ },
+ {
+  "id": "sphinx-doc__sphinx-8801",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 26,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-11400",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": 19,
+  "rule": "errors"
+ },
+ {
+  "id": "sympy__sympy-11870",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-11897",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 25,
+  "stop_at": 21,
+  "rule": "errors"
+ },
+ {
+  "id": "sympy__sympy-12171",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 17,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-12236",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-12419",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-12454",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-12481",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 24,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-13031",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-13043",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 29,
+  "rule": "stall"
+ },
+ {
+  "id": "sympy__sympy-13146",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 30,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-13177",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-13437",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 13,
+  "rule": "errors"
+ },
+ {
+  "id": "sympy__sympy-13471",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 35,
+  "stop_at": 9,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-13480",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 8,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-13647",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-13773",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 35,
+  "stop_at": 34,
+  "rule": "errors"
+ },
+ {
+  "id": "sympy__sympy-13895",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-13915",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-13971",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-14024",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-14308",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 31,
+  "stop_at": 27,
+  "rule": "stall"
+ },
+ {
+  "id": "sympy__sympy-14317",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 28,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-14396",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": 21,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-14774",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 10,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-14817",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-15011",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 14,
+  "rule": "errors"
+ },
+ {
+  "id": "sympy__sympy-15308",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 17,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-15345",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-15346",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 28,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-15609",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": 22,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-15678",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": 11,
+  "rule": "errors"
+ },
+ {
+  "id": "sympy__sympy-16106",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-16281",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-16503",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 31,
+  "stop_at": 30,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-16792",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 17,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-16988",
+  "resolved": true,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-17022",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-17139",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 13,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-17630",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 8,
+  "rule": "errors"
+ },
+ {
+  "id": "sympy__sympy-17655",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-18057",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": 10,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-18087",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 26,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-18189",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": 12,
+  "rule": "errors"
+ },
+ {
+  "id": "sympy__sympy-18199",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 27,
+  "stop_at": 14,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-18532",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 15,
+  "stop_at": 10,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-18621",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 31,
+  "stop_at": 26,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-18698",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 20,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-18835",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-19007",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 24,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-19254",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 9,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-19487",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 34,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-20049",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 20,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-20154",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 36,
+  "stop_at": 14,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-20212",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-20322",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 18,
+  "stop_at": 16,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-20442",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-20590",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-20639",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 31,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-21055",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 13,
+  "rule": "errors"
+ },
+ {
+  "id": "sympy__sympy-21171",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-21379",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 19,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-21612",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-21614",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-21627",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 31,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-21847",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-22005",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 12,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-22714",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 33,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-22840",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 28,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-23117",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 16,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-23191",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-23262",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 14,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-24066",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 31,
+  "stop_at": 14,
+  "rule": "errors"
+ },
+ {
+  "id": "sympy__sympy-24102",
+  "resolved": false,
+  "exit": "submitted (exit_cost)",
+  "steps": 32,
+  "stop_at": 27,
+  "rule": "stall"
+ },
+ {
+  "id": "sympy__sympy-24152",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 11,
+  "stop_at": null,
+  "rule": null
+ },
+ {
+  "id": "sympy__sympy-24213",
+  "resolved": true,
+  "exit": "submitted",
+  "steps": 16,
+  "stop_at": 9,
+  "rule": "repeat"
+ },
+ {
+  "id": "sympy__sympy-24909",
+  "resolved": false,
+  "exit": "submitted",
+  "steps": 19,
+  "stop_at": null,
+  "rule": null
+ }
+]

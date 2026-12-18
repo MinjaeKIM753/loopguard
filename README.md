@@ -43,7 +43,7 @@ A step limit only stops an agent after it has spent the whole budget. Most stuck
 
 | | |
 |---|---|
-| Arguments | whitespace and case are ignored, and so are `id`, `request_id`, `timestamp`, `nonce`. Change `Rules.ignore_keys` for your tools |
+| Arguments | whitespace and case are ignored, and so are `request_id`, `timestamp`, `nonce`. Change `Rules.ignore_keys` for your tools |
 | Numbers | `offset=0` and `offset=100` are different calls. Paging through a file is not a loop |
 | Reworded queries | plain word overlap, no embeddings. Paraphrases with new words get through |
 | Results | stall and errors need results. Without them repeat and cycle judge by arguments only, which is stricter |

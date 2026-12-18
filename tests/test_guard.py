@@ -153,3 +153,21 @@ def test_change_in_between_resets_repeat():
     g.step("python", "t.py", "fail")
     g.step("edit", "fix", "file changed")
     assert g.step("python", "t.py", "fail").level != "stop"
+
+
+def test_id_argument_is_not_ignored():
+    g = Guard()
+    for i in range(5):
+        assert g.step("get_issue", {"id": i}).level != "stop"
+
+
+def test_cli_defaults_follow_rules():
+    from loopguard.cli import main
+    import json, tempfile, os
+    calls = [{"tool": "t", "args": {"n": i}, "result": "x", "error": True} for i in range(3)]
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+        json.dump(calls, f)
+    try:
+        assert main([f.name]) == 0  # 3 failures: under the default of 4
+    finally:
+        os.unlink(f.name)

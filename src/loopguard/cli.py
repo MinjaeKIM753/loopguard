@@ -11,9 +11,10 @@ from .guard import Rules, scan
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="loopguard", description="Find where an agent run started going in circles.")
     p.add_argument("trace", help="JSON or JSONL file: a call list, or an Anthropic / OpenAI transcript ('-' for stdin)")
-    p.add_argument("--repeat", type=int, default=3)
-    p.add_argument("--stall", type=int, default=6)
-    p.add_argument("--errors", type=int, default=3)
+    d = Rules()
+    p.add_argument("--repeat", type=int, default=d.repeat)
+    p.add_argument("--stall", type=int, default=d.stall)
+    p.add_argument("--errors", type=int, default=d.errors)
     p.add_argument("--json", action="store_true")
     a = p.parse_args(argv)
 

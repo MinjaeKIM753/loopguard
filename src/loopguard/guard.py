@@ -5,7 +5,7 @@ import hashlib
 import json
 import re
 from collections import deque
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import Any, Callable, Iterable, Literal
 
 Level = Literal["ok", "warn", "stop"]
@@ -58,7 +58,7 @@ class Rules:
     window: int = 30
     warn_at: float = 0.67
     """Warn when a counter reaches this share of its limit."""
-    ignore_keys: tuple[str, ...] = ("request_id", "timestamp", "nonce", "id")
+    ignore_keys: tuple[str, ...] = ("request_id", "timestamp", "nonce")
 
 
 def _norm(obj: Any, ignore: tuple[str, ...]) -> Any:

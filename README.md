@@ -4,79 +4,32 @@
   <img src="header.png" alt="loopguard" width="640">
 </p>
 
-<p align="center">You feed it each tool call your agent makes. It tells you when the agent has started going in circles.</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.9%2B-3776ab" alt="python 3.9+">
+  <img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="no dependencies">
+  <img src="https://img.shields.io/badge/tested%20on-600%20SWE--agent%20runs-blue" alt="600 SWE-agent runs">
+  <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="MIT">
+</p>
 
-## What it is
-
-| You bring | You get back |
-|---|---|
-| The tool name and its arguments | `ok`, `warn` or `stop` |
-| The result, when you have it | Which rule fired and why |
-| Or a finished transcript (Anthropic or OpenAI format) | The call where the loop began |
-
-No dependencies. Works with any agent loop, framework or none.
-
-## Why it matters
-
-A step limit only stops an agent after it has spent the whole budget. Most stuck runs give themselves away much earlier.
+<p align="center">Feed it each tool call your agent makes. It tells you when the agent starts going in circles, long before a step limit would.</p>
 
 ![One stuck support agent, 18 tool calls](timeline.png)
 
 | | Stops at | Calls wasted |
 |---|---|---|
 | `max_steps=18` | call 18 | 12 |
-| loopguard, default rules | call 6 | 0 |
+| **loopguard** | **call 6** | **0** |
 
-## What it looks for
-
-| Rule | Fires when | Default |
-|---|---|---|
-| repeat | same tool, same arguments, same result, and nothing new happened in between. Reworded text counts too (word overlap ≥ 0.85) | 3rd time |
-| cycle | a run of 2 to 4 calls repeats, like open → click → back | 3 rounds |
-| stall | calls keep returning results it has already seen | 6 in a row |
-| errors | the same tool keeps failing | 4 in a row |
-| max_steps | plain step limit, off by default | off |
-
-`warn` comes at about two thirds of each limit, so you can nudge the model ("you already tried that") before you cut it off.
-
-## The limits
-
-| | |
-|---|---|
-| Arguments | whitespace and case are ignored, and so are `request_id`, `timestamp`, `nonce`. Change `Rules.ignore_keys` for your tools |
-| Numbers | `offset=0` and `offset=100` are different calls. Paging through a file is not a loop |
-| Reworded queries | plain word overlap, no embeddings. Paraphrases with new words get through |
-| Results | stall and errors need results. Without them repeat and cycle judge by arguments only, which is stricter |
-
-## On real agent runs
-
-600 public SWE-agent runs on SWE-bench Lite (GPT-4 and Claude 3 Opus, 300 each), replayed call by call. A run that was **resolved** and still got stopped is a false stop. A run that hit the **cost limit** is one that most likely went in circles.
-
-| | Resolved runs stopped | Cost-limit runs stopped | Calls cut from cost-limit runs |
-|---|---|---|---|
-| GPT-4, first version | 27 / 54 (50%) | 94 / 97 | 1859 / 3170 |
-| GPT-4, now | 6 / 54 (11%) | 48 / 97 | 724 / 3170 |
-| Claude 3 Opus, now | 0 / 35 (0%) | 34 / 167 | 263 / 3330 |
-
-The first version stopped half of the good runs. A coding agent runs `python reproduce.py` after every edit and calls `scroll_down` with no arguments over and over, and the old repeat rule counted those as loops. Now a repeat only counts when the result is also the same and nothing new came back in between.
-
-The 6 GPT-4 runs still stopped mostly sent the same broken edit 3 to 4 times in a row and got the same syntax error each time. That is a real loop. The agent got out of it on its own, which loopguard can't know in advance, so treat `stop` as "ask the model to change course" rather than "kill the run" if your agent is good at recovering.
-
-Script and per-run output: [`eval/`](eval). Trajectories come from the public `swe-bench-submissions` S3 bucket; resolved flags from [SWE-bench/experiments](https://github.com/SWE-bench/experiments).
-
-## Install and run
+## Quick start
 
 ```bash
 pip install git+https://github.com/MinjaeKIM753/loopguard
 ```
 
-Inside your loop:
-
 ```python
 from loopguard import Guard
 
 guard = Guard()
-
 for call in agent_tool_calls():
     v = guard.step(call.name, call.args, result=run(call))
     if v.level == "warn":
@@ -85,37 +38,44 @@ for call in agent_tool_calls():
         break
 ```
 
-Or on the tool itself. A call that would trip `repeat` or `cycle` is blocked before it runs:
+Or put `@guard.wrap` on a tool, and a looping call raises `LoopDetected` before it runs. On a saved transcript (plain list, Messages API or Chat Completions format): `loopguard run.json`.
 
-```python
-@guard.wrap
-def search(q: str): ...
+## What it catches
 
-search("x"); search("x")
-search("x")          # raises LoopDetected, search() never runs
-```
+| Rule | Fires when | Stops at |
+|---|---|---|
+| repeat | same tool, arguments and result, with nothing new in between | 3rd time |
+| cycle | a run of 2–4 calls repeats, like open → click → back | 3 rounds |
+| stall | results keep coming back that it has already seen | 6 in a row |
+| errors | the same tool keeps failing | 4 in a row |
 
-On a saved transcript:
+`warn` comes at about two thirds of each limit, so you can nudge the model before cutting it off.
 
-```bash
-$ loopguard examples/stuck_agent.json
-     1  search_docs
-     2  read_doc
-     3  search_docs
-?    4  read_doc  repeat: read_doc called 2x with the same arguments and result
-     5  search_docs
-!!   6  read_doc  repeat: read_doc called 3x with the same arguments and result
-...
-stop at call 6 of 18 (12 calls after it)
-```
+## On real agent runs
 
-The file can be a plain list of `{"tool", "args", "result"}`, a Messages API transcript with `tool_use` blocks, or a Chat Completions transcript with `tool_calls`. `--json` for machine output.
+600 public SWE-agent runs, replayed call by call. Stopping a **resolved** run is a false stop.
+
+| | Resolved runs stopped | Runs that hit the cost limit, stopped |
+|---|---|---|
+| GPT-4 | 6 / 54 (11%) | 48 / 97 |
+| Claude 3 Opus | 0 / 35 (0%) | 34 / 167 |
+
+The first version stopped half of GPT-4's good runs, because coding agents rerun `python reproduce.py` after every edit. Now a repeat counts only when the result is also the same. Script and per-run output: [`eval/`](eval).
+
+<details>
+<summary>Limits</summary>
+
+- Whitespace, case and keys like `request_id`, `timestamp`, `nonce` are ignored. Change `Rules.ignore_keys` for your tools.
+- `offset=0` and `offset=100` are different calls, so paging isn't a loop.
+- Reworded calls are matched by word overlap (≥ 0.85), not embeddings. Paraphrases with new words get through.
+- Without results, only repeat and cycle run, judged by arguments alone.
+- A stuck agent sometimes recovers on its own. If yours is good at that, treat `stop` as "change course", not "kill the run".
+</details>
 
 ## Next
 
-- [x] run it over public agent traces (SWE-agent, 600 runs)
-- [ ] more agent types: browser and support agents, not only coding
+- [ ] browser and support agents, not only coding
 - [ ] hooks for LangGraph and the OpenAI Agents SDK
 - [ ] optional embedding similarity for paraphrased calls
 
-MIT.
+MIT

@@ -1,7 +1,7 @@
 # loopguard
 
 <p align="center">
-  <img src="header.png" alt="loopguard" width="640">
+  <img src="header.png" alt="loopguard: stops an AI agent that keeps repeating the same tool calls. One stuck agent stopped at call 6 of 18." width="820">
 </p>
 
 <p align="center">
